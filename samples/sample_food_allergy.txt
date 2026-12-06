@@ -1,0 +1,14 @@
+GREEN VALLEY HOSPITAL - SYNTHETIC DISCHARGE SUMMARY (FOR TESTING ONLY)
+Patient Name: Arjun Mehta (Synthetic Test Patient) | Age/Sex: 42Y / Male
+Discharge Date: 2026-12-05 | Doctor: Dr. N. Kapoor, Gastroenterology
+
+DIAGNOSIS:
+Acute Viral Gastroenteritis with mild dehydration (Resolved).
+
+DISCHARGE MEDICATIONS:
+1. Oral Rehydration Salts (ORS) Sachet - Dissolve 1 sachet in 1 liter water and sip throughout the day for 3 days.
+2. Cap. Saccharomyces boulardii 250 mg - 1 capsule twice daily (Morning and Night, 1-0-1) AFTER MEALS for 5 days.
+3. Tab. Ondansetron 4 mg - 1 tablet in the Morning (1-0-0) BEFORE BREAKFAST for 2 days if nauseous.
+
+FOLLOW-UP:
+2026-12-11 at 04:00 PM with Dr. N. Kapoor, GI OPD.

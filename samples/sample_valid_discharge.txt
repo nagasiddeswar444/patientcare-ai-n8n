@@ -1,0 +1,30 @@
+CITY GENERAL HOSPITAL - SYNTHETIC DISCHARGE SUMMARY (FOR TESTING ONLY)
+Patient Name: Rajesh Verma (Synthetic Test Patient) | Age/Sex: 54Y / Male
+Admission Date: 2026-11-28 | Discharge Date: 2026-12-03
+Department: Internal Medicine & Pulmonology | Attending Physician: Dr. Ananya Sharma, MD
+
+PRIMARY DIAGNOSIS:
+1. Acute Community-Acquired Pneumonia (Right Lower Lobe)
+2. Essential Hypertension (Stage 1) - Controlled
+3. Mild Hypokalemia (Resolved during inpatient stay)
+
+HOSPITAL COURSE SUMMARY:
+Patient presented with fever, productive cough, and mild dyspnea. Chest radiograph demonstrated right lower lobe consolidation. Treated with intravenous antibiotics and nebulization, transitioned to oral therapy with marked clinical improvement and stable oxygen saturation (SpO2 97% on room air).
+
+DISCHARGE MEDICATIONS:
+1. Tab. Amoxicillin-Clavulanate 625 mg - 1 tablet twice daily (Morning and Night, 1-0-1) AFTER MEALS for 5 days.
+2. Tab. Azithromycin 500 mg - 1 tablet once daily (Afternoon, 0-1-0) BEFORE MEALS for 3 days.
+3. Tab. Paracetamol 650 mg - 1 tablet in the Evening (0-0-1-0) AFTER MEALS for 3 days if fever > 100 F.
+4. Tab. Amlodipine 5 mg - 1 tablet once daily in the Morning (1-0-0) AFTER BREAKFAST (Continue ongoing).
+5. Syrup Ambroxol 15 mg/5 mL - 10 mL at Night (0-0-0-1) AFTER DINNER for 5 days for cough relief.
+
+RECOVERY & LIFESTYLE ADVICE:
+- Complete the full antibiotic course even if fever resolves early.
+- Maintain adequate oral hydration (2 to 2.5 liters/day unless restricted).
+- Perform deep breathing / incentive spirometry exercises 10 times every 2 hours while awake.
+- Monitor blood pressure twice weekly and rest for 5 days before resuming strenuous activity.
+
+FOLLOW-UP APPOINTMENT:
+Date: 2026-12-10 at 10:30 AM
+Doctor: Dr. Ananya Sharma, General Medicine OPD (Room 204)
+Carry chest X-ray film and medication strip pack during follow-up.

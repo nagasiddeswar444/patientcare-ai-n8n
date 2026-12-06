@@ -1,0 +1,18 @@
+APEX MULTISPECIALTY HOSPITAL - SYNTHETIC DISCHARGE SUMMARY (FOR TESTING ONLY)
+Patient Name: Suresh Nair (Synthetic Test Patient) | Age/Sex: 47Y / Male
+Discharge Date: 2026-12-04 | Doctor: Dr. Kavita Menon, Cardiology
+
+DIAGNOSIS:
+Unstable Angina (Post-stabilization) and Dyslipidemia.
+
+DISCHARGE MEDICATIONS LIST:
+1. Tab. Clopidogrel 75 mg - 1 tablet once daily in the Morning (1-0-0) AFTER BREAKFAST for 30 days.
+2. Tab. Atorvastatin 40 mg - 1 tablet at Night (0-0-0-1) AFTER DINNER for 30 days.
+3. Tab. Metoprolol 25 mg - 1 tablet once daily in the Morning (1-0-0) AFTER BREAKFAST for 30 days.
+
+ADDITIONAL DISCHARGE NOTE FROM RESIDENT:
+- Tab. Atorvastatin 10 mg twice daily (1-0-1) BEFORE MEALS.
+- Continue Tab. Clopidogrel 75 mg daily.
+
+FOLLOW-UP:
+2026-12-12 at 09:30 AM, Cardiology OPD.

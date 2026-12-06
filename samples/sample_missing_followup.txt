@@ -1,0 +1,17 @@
+SUNRISE HOSPITAL - SYNTHETIC DISCHARGE SUMMARY (FOR TESTING ONLY)
+Patient Name: Priya Kulkarni (Synthetic Test Patient) | Age/Sex: 38Y / Female
+Discharge Date: 2026-12-05 | Doctor: Dr. R. Deshmukh, Orthopedics
+
+DIAGNOSIS:
+Right Ankle Sprain (Grade II) with soft tissue edema.
+
+DISCHARGE MEDICATIONS:
+1. Tab. Aceclofenac 100 mg - 1 tablet twice daily (Morning and Night, 1-0-1) AFTER MEALS for 5 days.
+2. Tab. Pantoprazole 40 mg - 1 tablet once daily in the Morning (1-0-0) BEFORE BREAKFAST for 5 days.
+
+RECOVERY INSTRUCTIONS:
+- R.I.C.E. protocol (Rest, Ice pack 15 mins 3x/day, Compression bandage, Limb Elevation).
+- Non-weight bearing for 48 hours; use ankle brace when walking.
+
+FOLLOW-UP:
+Follow up in Orthopedics OPD as needed (no specific date documented).

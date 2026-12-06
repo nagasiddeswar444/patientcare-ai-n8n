@@ -1,0 +1,14 @@
+METRO CARE CLINIC - SYNTHETIC DISCHARGE SUMMARY (FOR TESTING ONLY)
+Patient Name: Meena Iyer (Synthetic Test Patient) | Age/Sex: 61Y / Female
+Discharge Date: 2026-12-04 | Doctor: Dr. Vivek Rao, Endocrinology
+
+DIAGNOSIS:
+Type 2 Diabetes Mellitus with mild peripheral neuropathy and Acute Gastritis.
+
+DISCHARGE MEDICATIONS:
+1. Tab. Metformin - Take twice daily (Morning and Night, 1-0-1) AFTER MEALS for 30 days. [NOTE: Strength/dosage omitted in chart]
+2. Tab. Pantoprazole 40 mg - 1 tablet once daily in the Morning (1-0-0) BEFORE BREAKFAST for 14 days.
+3. Cap. Pregabalin 75 mg - 1 capsule at Night (0-0-0-1) for 14 days.
+
+FOLLOW-UP:
+Review on 2026-12-18 at 11:00 AM with Dr. Vivek Rao, Endocrinology Clinic.

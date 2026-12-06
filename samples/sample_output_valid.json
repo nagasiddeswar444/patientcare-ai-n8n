@@ -1,0 +1,168 @@
+{
+  "status": "success",
+  "language": "English",
+  "diagnosis": {
+    "primary_diagnosis": "Acute Community-Acquired Pneumonia (Right Lower Lobe) and Essential Hypertension (Stage 1 - Controlled)",
+    "secondary_conditions": [
+      "Mild Hypokalemia (Resolved during inpatient stay)"
+    ],
+    "medical_terms_explained": [
+      {
+        "term": "Community-Acquired Pneumonia",
+        "simple_meaning": "A lung infection caught outside the hospital that was treated with antibiotics."
+      },
+      {
+        "term": "Essential Hypertension",
+        "simple_meaning": "Long-term high blood pressure managed with daily medication."
+      },
+      {
+        "term": "Mild Hypokalemia",
+        "simple_meaning": "Slightly low potassium level in the blood, which returned to normal before discharge."
+      }
+    ]
+  },
+  "simple_explanation": "You were admitted for a lung infection (pneumonia) on the lower right side and mild high blood pressure. You responded well to hospital treatment and your oxygen level is normal (97%). At home, finish your full antibiotic course, continue your blood pressure medicine, and attend your follow-up visit.",
+  "medications": [
+    {
+      "name": "Tab. Amoxicillin-Clavulanate",
+      "dosage": "625 mg",
+      "frequency": "Twice daily (1-0-1)",
+      "timing": "Morning and Night",
+      "meal_condition": "After meals",
+      "duration": "5 days",
+      "purpose": "Antibiotic to clear lung infection",
+      "original_instruction": "Tab. Amoxicillin-Clavulanate 625 mg - 1 tablet twice daily (Morning and Night, 1-0-1) AFTER MEALS for 5 days.",
+      "has_conflict": false,
+      "conflict_details": ""
+    },
+    {
+      "name": "Tab. Azithromycin",
+      "dosage": "500 mg",
+      "frequency": "Once daily (0-1-0)",
+      "timing": "Afternoon",
+      "meal_condition": "Before meals",
+      "duration": "3 days",
+      "purpose": "Antibiotic for respiratory infection",
+      "original_instruction": "Tab. Azithromycin 500 mg - 1 tablet once daily (Afternoon, 0-1-0) BEFORE MEALS for 3 days.",
+      "has_conflict": false,
+      "conflict_details": ""
+    },
+    {
+      "name": "Tab. Paracetamol",
+      "dosage": "650 mg",
+      "frequency": "Once in the Evening (0-0-1-0) if fever > 100 F",
+      "timing": "Evening",
+      "meal_condition": "After meals",
+      "duration": "3 days",
+      "purpose": "Fever and discomfort relief",
+      "original_instruction": "Tab. Paracetamol 650 mg - 1 tablet in the Evening (0-0-1-0) AFTER MEALS for 3 days if fever > 100 F.",
+      "has_conflict": false,
+      "conflict_details": ""
+    },
+    {
+      "name": "Tab. Amlodipine",
+      "dosage": "5 mg",
+      "frequency": "Once daily (1-0-0)",
+      "timing": "Morning",
+      "meal_condition": "After breakfast",
+      "duration": "Ongoing",
+      "purpose": "Controls blood pressure",
+      "original_instruction": "Tab. Amlodipine 5 mg - 1 tablet once daily in the Morning (1-0-0) AFTER BREAKFAST (Continue ongoing).",
+      "has_conflict": false,
+      "conflict_details": ""
+    },
+    {
+      "name": "Syrup Ambroxol",
+      "dosage": "10 mL (15 mg/5 mL)",
+      "frequency": "Once at Night (0-0-0-1)",
+      "timing": "Night",
+      "meal_condition": "After dinner",
+      "duration": "5 days",
+      "purpose": "Loosens mucus and eases cough",
+      "original_instruction": "Syrup Ambroxol 15 mg/5 mL - 10 mL at Night (0-0-0-1) AFTER DINNER for 5 days for cough relief.",
+      "has_conflict": false,
+      "conflict_details": ""
+    }
+  ],
+  "medication_schedule": {
+    "morning": [
+      {
+        "medicine": "Tab. Amoxicillin-Clavulanate",
+        "dosage": "625 mg",
+        "meal_condition": "After meals",
+        "notes": "1 tablet (5 days)"
+      },
+      {
+        "medicine": "Tab. Amlodipine",
+        "dosage": "5 mg",
+        "meal_condition": "After breakfast",
+        "notes": "1 tablet (ongoing)"
+      }
+    ],
+    "afternoon": [
+      {
+        "medicine": "Tab. Azithromycin",
+        "dosage": "500 mg",
+        "meal_condition": "Before meals",
+        "notes": "1 tablet (3 days)"
+      }
+    ],
+    "evening": [
+      {
+        "medicine": "Tab. Paracetamol",
+        "dosage": "650 mg",
+        "meal_condition": "After meals",
+        "notes": "1 tablet only if fever > 100 F (3 days)"
+      }
+    ],
+    "night": [
+      {
+        "medicine": "Tab. Amoxicillin-Clavulanate",
+        "dosage": "625 mg",
+        "meal_condition": "After meals",
+        "notes": "1 tablet (5 days)"
+      },
+      {
+        "medicine": "Syrup Ambroxol",
+        "dosage": "10 mL",
+        "meal_condition": "After dinner",
+        "notes": "For cough relief (5 days)"
+      }
+    ]
+  },
+  "dietary_guidelines": {
+    "dos": [
+      "Drink 2 to 2.5 liters of fluids daily unless restricted",
+      "Eat balanced low-salt home-cooked meals with vegetables, lentils, and soft grains"
+    ],
+    "donts": [
+      "Avoid high-sodium packaged foods, pickles, and deep-fried items",
+      "Avoid smoking or exposure to smoke"
+    ],
+    "allergy_warnings": []
+  },
+  "recovery_instructions": [
+    "Complete the full antibiotic course even if your fever goes away early.",
+    "Do deep breathing / incentive spirometry exercises 10 times every 2 hours while awake.",
+    "Check your blood pressure twice weekly and rest for 5 days before heavy activity."
+  ],
+  "red_flag_symptoms": [
+    "Worsening shortness of breath or rapid breathing",
+    "Chest pain, persistent high fever (> 102 F), or coughing up blood",
+    "Severe dizziness, confusion, or bluish lips/nails"
+  ],
+  "follow_up": {
+    "date": "2026-12-10",
+    "time": "10:30 AM",
+    "doctor": "Dr. Ananya Sharma",
+    "department": "General Medicine OPD (Room 204)",
+    "instructions": "Carry chest X-ray film and medication strip pack during follow-up."
+  },
+  "whatsapp_reminder": "Hello! Reminder: Your follow-up visit with Dr. Ananya Sharma (General Medicine OPD, Room 204) is on 2026-12-10 at 10:30 AM. Please carry your chest X-ray film and medication strips.",
+  "sms_reminder": "Follow-up reminder: 2026-12-10 at 10:30 AM with Dr. Ananya Sharma, Room 204. Bring chest X-ray & medicines.",
+  "uncertainties": [],
+  "safety_warnings": [
+    "Follow your doctor's original prescription and contact your doctor or pharmacist if any symptom worsens.",
+    "This summary is for patient understanding only and does not replace professional medical advice. Contact your doctor or pharmacist if anything is unclear."
+  ]
+}
