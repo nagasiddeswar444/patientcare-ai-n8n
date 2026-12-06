@@ -30,6 +30,7 @@ const server = http.createServer((req, res) => {
     const target = new URL(N8N_WEBHOOK_URL);
     const headers = { ...req.headers, host: target.host };
     delete headers['content-length'];
+    delete headers['accept-encoding'];
     // Preserve content-length if present for multipart boundaries
     if (req.headers['content-length']) {
       headers['content-length'] = req.headers['content-length'];
