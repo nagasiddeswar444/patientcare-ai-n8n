@@ -188,7 +188,11 @@
       <div class="field">
         <label for="webhookUrl">n8n Webhook URL</label>
         <input id="webhookUrl" type="url" value="http://localhost:5678/webhook/patientcare-ai" required />
-        <div class="hint">Default n8n production webhook URL. Update port if running on a custom port (e.g. 5679).</div>
+        <div class="actions" style="margin-top: 8px;">
+          <button id="useProdUrlBtn" type="button" class="secondary">Production URL (Active Workflow)</button>
+          <button id="useTestUrlBtn" type="button" class="secondary">Test URL (n8n "Execute workflow" Canvas)</button>
+        </div>
+        <div class="hint">Click <strong>Test URL</strong> after pressing <strong>Execute workflow</strong> in n8n to watch nodes animate live when you upload a PDF.</div>
       </div>
 
       <div class="grid">
@@ -241,9 +245,21 @@
 
   <script>
     const webhookUrlInput = document.getElementById('webhookUrl');
-    if (window.location.protocol.startsWith('http')) {
-      webhookUrlInput.value = `${window.location.origin}/api/care-plan`;
-    }
+    const isHttpOrigin = window.location.protocol.startsWith('http');
+    const prodUrl = isHttpOrigin
+      ? `${window.location.origin}/api/care-plan`
+      : 'http://localhost:5678/webhook/patientcare-ai';
+    const testUrl = isHttpOrigin
+      ? `${window.location.origin}/api/care-plan-test`
+      : 'http://localhost:5678/webhook-test/patientcare-ai';
+    webhookUrlInput.value = prodUrl;
+
+    document.getElementById('useProdUrlBtn').addEventListener('click', () => {
+      webhookUrlInput.value = prodUrl;
+    });
+    document.getElementById('useTestUrlBtn').addEventListener('click', () => {
+      webhookUrlInput.value = testUrl;
+    });
 
     const form = document.getElementById('careForm');
     const submitBtn = document.getElementById('submitBtn');
